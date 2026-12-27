@@ -1,7 +1,7 @@
 url: https://ingestion.trebellar.app/alive
-status: up
-code: 200
-responseTime: 196
-lastUpdated: 2026-12-26T23:07:14.808Z
+status: down
+code: 403
+responseTime: 54
+lastUpdated: 2026-12-27T05:59:21.841Z
 startTime: 2024-04-29T18:49:19.040Z
 generator: Upptime <https://github.com/upptime/upptime>
